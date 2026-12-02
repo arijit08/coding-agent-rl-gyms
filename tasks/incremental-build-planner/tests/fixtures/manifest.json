@@ -1,0 +1,7 @@
+{
+  "app": {"revision": "r3", "deps": ["ui", "api"]},
+  "ui": {"revision": "r2", "deps": ["schema"]},
+  "api": {"revision": "r1", "deps": ["schema"]},
+  "schema": {"revision": "r4", "deps": []},
+  "docs": {"revision": "r1", "deps": []}
+}

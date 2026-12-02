@@ -1,0 +1,11 @@
+sku_id,category,material_name,unit_type,rate_per_unit,wastage_pct,bulk_discount_pct
+WD-TEAK-01,wood,Burma Teak Grade A,sq_ft,420.00,12.0,5.0
+WD-OAK-02,wood,White Oak Kiln Dried,sq_ft,310.00,10.0,6.0
+WD-WAL-03,wood,American Black Walnut,sq_ft,540.00,15.0,8.0
+WD-PLY-04,wood,BWP Marine Plywood,sq_ft,115.00,8.0,4.0
+WD-MDF-05,wood,HDHMR Moisture Resistant Board,sq_ft,85.00,5.0,3.0
+WD-ASH-06,wood,European White Ash,sq_ft,275.00,10.0,5.0
+HW-HNG-01,hardware,Soft Close Hydraulic Hinge,piece,145.00,0.0,0.0
+HW-SLD-02,hardware,Telescopic Drawer Channel 500mm,pair,380.00,0.0,0.0
+HW-HDL-03,hardware,Brushed Brass Cabinet Pull,piece,210.00,0.0,0.0
+HW-LCK-04,hardware,Multi-Point Wardrobe Cam Lock,piece,195.00,0.0,0.0

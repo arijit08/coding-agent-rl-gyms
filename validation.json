@@ -1,0 +1,92 @@
+{
+  "harbor_version": "0.23.0",
+  "backend": "Docker (Linux)",
+  "control_trials": [
+    {
+      "task": "furniture-quote-engine",
+      "agent": "oracle",
+      "reward": 1,
+      "task_checksum": "fa2c36fd8b0f5b565222b0afe8705f06f3a1ece922befba33c5bbfbb4847a374"
+    },
+    {
+      "task": "incremental-build-planner",
+      "agent": "oracle",
+      "reward": 1,
+      "task_checksum": "ea942dce964d2da87c24671a8c9be99ec62ee43395ee1133888edd2ae10a9411"
+    },
+    {
+      "task": "webhook-ledger-idempotency",
+      "agent": "oracle",
+      "reward": 1,
+      "task_checksum": "cbe32b53402e0d98514ebb7753a5795c116ca08a7014ef440a14e033cf11df07"
+    },
+    {
+      "task": "furniture-quote-engine",
+      "agent": "nop",
+      "reward": 0,
+      "task_checksum": "fa2c36fd8b0f5b565222b0afe8705f06f3a1ece922befba33c5bbfbb4847a374"
+    },
+    {
+      "task": "incremental-build-planner",
+      "agent": "nop",
+      "reward": 0,
+      "task_checksum": "ea942dce964d2da87c24671a8c9be99ec62ee43395ee1133888edd2ae10a9411"
+    },
+    {
+      "task": "webhook-ledger-idempotency",
+      "agent": "nop",
+      "reward": 0,
+      "task_checksum": "cbe32b53402e0d98514ebb7753a5795c116ca08a7014ef440a14e033cf11df07"
+    }
+  ],
+  "incorrect_planners": [
+    {
+      "task": "incremental-build-planner",
+      "agent": "oracle",
+      "reward": 0,
+      "task_checksum": "af441cfe48895800ca40a30a5b2a69f42f82caf7bce8393c2c6a93a5a0fa7e2f",
+      "incorrect_variant": "fifo-ready-queue",
+      "failed_checks": [
+        "test_cli_and_preserved_output",
+        "test_generated_graphs",
+        "test_incremental_diamond"
+      ]
+    },
+    {
+      "task": "incremental-build-planner",
+      "agent": "oracle",
+      "reward": 0,
+      "task_checksum": "56491cabe0ccecf15ff9c3615b6be019c4a965b584ed3941c926492de7684804",
+      "incorrect_variant": "ignores-cycles",
+      "failed_checks": [
+        "test_reachable_errors_and_recovery"
+      ]
+    },
+    {
+      "task": "incremental-build-planner",
+      "agent": "oracle",
+      "reward": 0,
+      "task_checksum": "a20fe9ffa27dbb3408dfbed1f3da931bf03af3145359b2f5b3c9f7f517f67b18",
+      "incorrect_variant": "local-only-cache",
+      "failed_checks": [
+        "test_cli_and_preserved_output",
+        "test_deep_shared_graph",
+        "test_generated_graphs",
+        "test_incremental_diamond"
+      ]
+    },
+    {
+      "task": "incremental-build-planner",
+      "agent": "oracle",
+      "reward": 0,
+      "task_checksum": "1b1d11a4ea8df791e0659b699eb4bd3eadaf665d443413b3bf9fd16f6f34a622",
+      "incorrect_variant": "mutates-input",
+      "failed_checks": [
+        "test_deep_shared_graph",
+        "test_generated_graphs",
+        "test_incremental_diamond",
+        "test_reachable_errors_and_recovery"
+      ]
+    }
+  ]
+}

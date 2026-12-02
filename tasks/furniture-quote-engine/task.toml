@@ -1,0 +1,22 @@
+schema_version = "1.4"
+artifacts = ["/app/quote_calculator.py"]
+
+[metadata]
+author_name = "Arijit"
+difficulty = "medium"
+category = "data-engineering"
+tags = ["python", "pandas", "decimal", "etl", "pricing-engine", "data-validation"]
+
+[verifier]
+environment_mode = "separate"
+network_mode = "no-network"
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

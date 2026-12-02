@@ -1,0 +1,321 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "wood_material": "Burma Teak Grade A",
+    "length": 6.0,
+    "width": 3.0,
+    "unit": "ft",
+    "thickness_mm": 18,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 4
+      },
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1002",
+    "wood_material": "white oak kd",
+    "length": 1828.8,
+    "width": 914.4,
+    "unit": "mm",
+    "thickness_mm": 25,
+    "panel_count": 3,
+    "hardware": [
+      {
+        "item_sku": "HW-SLD-02",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1003",
+    "wood_material": "710 BWP Plywood",
+    "length": 243.84,
+    "width": 121.92,
+    "unit": "cm",
+    "thickness_mm": 18,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 8
+      },
+      {
+        "item_sku": "HW-LCK-04",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1004",
+    "wood_material": "American Walnut",
+    "length": 72.0,
+    "width": 36.0,
+    "unit": "in",
+    "thickness_mm": 24,
+    "panel_count": 1,
+    "hardware": [
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1005",
+    "wood_material": "HDHMR Green",
+    "length": 8.0,
+    "width": 4.0,
+    "unit": "ft",
+    "thickness_mm": 16,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-SLD-02",
+        "qty": 4
+      },
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1006",
+    "wood_material": "Euro White Ash",
+    "length": 152.4,
+    "width": 76.2,
+    "unit": "cm",
+    "thickness_mm": 18,
+    "panel_count": 4,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1007",
+    "wood_material": "Synthetic Bamboo Veneer",
+    "length": 5.0,
+    "width": 3.0,
+    "unit": "ft",
+    "thickness_mm": 18,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1008",
+    "wood_material": "WD-TEAK-01",
+    "length": 2400.0,
+    "width": 1200.0,
+    "unit": "mm",
+    "thickness_mm": 22,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-LCK-04",
+        "qty": 1
+      },
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1009",
+    "wood_material": "Marine Ply BWP",
+    "length": 48.0,
+    "width": 24.0,
+    "unit": "in",
+    "thickness_mm": 12,
+    "panel_count": 5,
+    "hardware": [
+      {
+        "item_sku": "HW-SLD-02",
+        "qty": 5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1010",
+    "wood_material": "Black Walnut",
+    "length": 5.0,
+    "width": 2.5,
+    "unit": "ft",
+    "thickness_mm": 18,
+    "panel_count": 4,
+    "hardware": [
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1011",
+    "wood_material": "CP Teak A",
+    "length": 914.4,
+    "width": 609.6,
+    "unit": "mm",
+    "thickness_mm": 18,
+    "panel_count": 3,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1012",
+    "wood_material": "White Oak Kiln Dried",
+    "length": 10.0,
+    "width": 2.5,
+    "unit": "ft",
+    "thickness_mm": 20,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-SLD-02",
+        "qty": 2
+      },
+      {
+        "item_sku": "HW-LCK-04",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1013",
+    "wood_material": "HDHMR Board",
+    "length": 1219.2,
+    "width": 609.6,
+    "unit": "mm",
+    "thickness_mm": 18,
+    "panel_count": 3,
+    "hardware": [
+      {
+        "item_sku": "HW-UNKNOWN-99",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1014",
+    "wood_material": "White Ash",
+    "length": 60.0,
+    "width": 30.0,
+    "unit": "in",
+    "thickness_mm": 25,
+    "panel_count": 4,
+    "hardware": [
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1015",
+    "wood_material": "BWP Marine Plywood",
+    "length": 182.88,
+    "width": 121.92,
+    "unit": "cm",
+    "thickness_mm": 19,
+    "panel_count": 3,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 10
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1016",
+    "wood_material": "Teak Grade-A",
+    "length": 4.0,
+    "width": 2.0,
+    "unit": "ft",
+    "thickness_mm": 18,
+    "panel_count": 2,
+    "hardware": []
+  },
+  {
+    "order_id": "ORD-1017",
+    "wood_material": "Kiln Dried White Oak",
+    "length": 120.0,
+    "width": 60.0,
+    "unit": "cm",
+    "thickness_mm": 18,
+    "panel_count": 2,
+    "hardware": [
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1018",
+    "wood_material": "WD-WAL-03",
+    "length": 1524.0,
+    "width": 762.0,
+    "unit": "mm",
+    "thickness_mm": 30,
+    "panel_count": 4,
+    "hardware": [
+      {
+        "item_sku": "HW-SLD-02",
+        "qty": 6
+      },
+      {
+        "item_sku": "HW-LCK-04",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1019",
+    "wood_material": "HDHMR Moisture Resistant Board",
+    "length": 36.0,
+    "width": 24.0,
+    "unit": "in",
+    "thickness_mm": 18,
+    "panel_count": 10,
+    "hardware": [
+      {
+        "item_sku": "HW-HNG-01",
+        "qty": 12
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1020",
+    "wood_material": "European White Ash",
+    "length": 213.36,
+    "width": 91.44,
+    "unit": "cm",
+    "thickness_mm": 18,
+    "panel_count": 1,
+    "hardware": [
+      {
+        "item_sku": "HW-HDL-03",
+        "qty": 1
+      }
+    ]
+  }
+]
