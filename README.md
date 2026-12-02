@@ -1,6 +1,6 @@
 # Coding agent RL gyms
 
-Three executable coding challenges by Arijit. Each starts with a reproducible bug in a Python project and scores the agent's repair in a fresh Docker container. The tasks use the Harbor format used by Terminal-Bench 2.0. They are independent portfolio projects.
+Three executable coding challenges by me (Arijit). Each starts with a reproducible bug in a Python project and scores the agent's repair in a fresh Docker container. The tasks use the Harbor format used by Terminal-Bench 2.0. They are independent portfolio projects.
 
 ## Explore the tasks
 
